@@ -175,6 +175,7 @@
 - [Mercor](https://mercor.com) - The AI interviewer and talent marketplace: its agent screens candidates in structured video interviews and matches them to roles — and increasingly to AI-training gigs. · `human-handoff` `api-native` · [spec](https://www.agentlist.io/systems/mercor)
 - [Piper](https://www.qualified.com) - Qualified's inbound AI SDR: she greets and qualifies website visitors in chat, works target accounts, and routes or books meetings against your CRM. · `human-handoff` `web-research` `api-native` · [spec](https://www.agentlist.io/systems/piper)
 - [Sierra](https://sierra.ai) - The customer-service AI employee for large consumer brands: it resolves support conversations across chat and voice, takes actions in business systems, and bills on outcomes. · `human-handoff` `voice` `memory` `api-native` · [spec](https://www.agentlist.io/systems/sierra)
+- [Chargezen Concierge](https://chargezen.com/concierge) - Self-serve AI digital employees for customer support and back-office operations across inbound/outbound phone (25 languages), chat, SMS, WhatsApp, and email, with a unified human team inbox and published pass-through credit pricing ($20/mo Starter, $199/mo Pro, $0/seat). · `human-handoff` `voice` `memory` `api-native`
 
 ## On-call & ops agents
 
